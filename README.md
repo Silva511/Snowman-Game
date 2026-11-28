@@ -5,6 +5,8 @@ Trabalho prático de **Programação Orientada a Objetos II** (Licenciatura em E
 
 O jogador controla um monstro que empurra bolas de neve pelo tabuleiro. As bolas crescem ao rolar sobre a neve, e o objetivo é empilhá-las pela ordem certa (grande, média, pequena) para construir um boneco de neve.
 
+![Captura de ecrã do jogo](docs/screenshot.jpg)
+
 ## Funcionalidades
 
 - Movimento com as **setas do teclado**; as bolas crescem ao passar pela neve
@@ -42,4 +44,4 @@ Também pode ser aberto diretamente no **IntelliJ IDEA** (projeto Maven) e execu
 ## Autores
 
 - **Evandro Rocha** — [GitHub](https://github.com/Silva511)
-
+- **José Castigo**
