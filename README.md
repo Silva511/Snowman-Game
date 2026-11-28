@@ -42,4 +42,4 @@ Também pode ser aberto diretamente no **IntelliJ IDEA** (projeto Maven) e execu
 ## Autores
 
 - **Evandro Rocha** — [GitHub](https://github.com/Silva511)
-- **José Castigo**
+
